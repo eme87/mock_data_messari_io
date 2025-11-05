@@ -1,0 +1,12 @@
+services:
+
+  # Mock Messari API Service
+  # this service simulates the Messari API for testing purposes
+  # dockerfile path needs to be adjusted based on project structure
+  mock-api:
+    container_name: cryptocop-mock-messari
+    build:
+      context: .
+      dockerfile: ./mock.messari.api/Dockerfile
+    networks:
+      - cryptocop-net
